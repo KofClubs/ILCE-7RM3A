@@ -1,0 +1,46 @@
+# Build outputs
+out/
+
+# Local build intermediate directories
+**/.obj/
+
+# C/C++ compilation artifacts
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+
+# Executables / binaries
+*.exe
+*.out
+
+# Logs
+*.log
+
+# Archives / packaged artifacts
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# macOS filesystem junk
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Editor / IDE local files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
